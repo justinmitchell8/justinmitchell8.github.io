@@ -1,0 +1,95 @@
+<!doctype html>
+<!--
+  FILE 1 OF 3: index.html = the PARTS LIST (structure and words).
+  Every <tag> below is one part. Tags that open must close: <p> ... </p>.
+  Anything between arrow-dash-dash brackets, like this note, is a comment. The browser ignores it.
+  Search for "EDIT ME" to find the things that are yours to change.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Justin Mitchell | Physics researcher</title>
+  <meta name="description" content="Portfolio of Justin Mitchell: research, CV, and art.">
+  <!-- This line connects file 2 (the paint) to this page. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <a class="brand" href="#home">Justin Mitchell</a>
+    <!-- href="#research" jumps to the section whose id is "research" -->
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#cv">CV</a>
+      <a href="#art">Art</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h1>Justin Mitchell</h1>
+      <!-- EDIT ME: one honest sentence about who you are. -->
+      <p class="lead">M.S. Physics candidate working on photon-transport simulations for the IceCube Upgrade, and an artist who plays piano and guitar.</p>
+      <p>
+        <a class="button" href="#research">See my research</a>
+        <!-- EDIT ME: replace the zeros with your real ORCID iD. -->
+        <a class="button ghost" href="https://orcid.org/0000-0000-0000-0000">ORCID</a>
+      </p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <!-- Each <article class="card"> is one project. Copy a whole card to add another. -->
+      <div class="cards">
+        <article class="card">
+          <h3>mDOM photon-transport simulation</h3>
+          <p>Geant4 Monte Carlo simulations of how light reaches the optical modules in the IceCube Upgrade.</p>
+          <p class="meta">IceCube Collaboration</p>
+        </article>
+        <article class="card">
+          <h3>Name that Neutrino</h3>
+          <p>Co-author on a paper in European Physical Journal Plus, 2024.</p>
+          <p class="meta">Publication</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cv">
+      <h2>CV</h2>
+      <p>My current CV as a PDF.</p>
+      <!--
+        EDIT ME: put your PDF in this folder and keep the name cv.pdf.
+        WARNING: this site will be public. Leave your home address and phone number off the PDF.
+      -->
+      <p><a class="button" href="cv.pdf">Download CV</a></p>
+    </section>
+
+    <section id="art">
+      <h2>Art</h2>
+      <p>Tap the ground. This is the puddle from lesson 1, and it is wired up by file 3.</p>
+      <!-- The id names are how script.js finds these parts. -->
+      <div id="ground" class="ground" role="button" tabindex="0" aria-label="Tap to splash the puddle">
+        <div id="puddle" class="puddle"></div>
+      </div>
+      <p class="code" id="readout"></p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- EDIT ME: use an email you are happy to make public. -->
+      <p><a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built by hand by Justin.</p>
+  </footer>
+
+  <!-- This line connects file 3 (the motor). It goes LAST so the parts above already exist when it runs. -->
+  <script src="script.js"></script>
+</body>
+</html>
